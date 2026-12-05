@@ -40,7 +40,7 @@ function parseLines(d = data) {
 function getTotalEligibleDirsSizes(parsed = parseLines()) {
   return Object.entries(parsed).reduce(
     (acc, [_, size]) => (size > 100_000 ? acc : acc + size),
-    0
+    0,
   );
 }
 

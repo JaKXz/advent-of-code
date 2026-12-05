@@ -14,7 +14,7 @@ const initialStacks = (d = data, height = 9) =>
       if (!result) return acc;
       return acc.map((stack, i) => stack + result[i].replaceAll(/\W/g, ""));
     },
-    range(1, height).map(() => "")
+    range(1, height).map(() => ""),
   );
 
 const procedure = (d = data, start = 10) => d.slice(start);
@@ -50,17 +50,17 @@ test("part 1", () => {
         `    [D]    
 [N] [C]    
 [Z] [M] [P]`.split("\n"),
-        3
+        3,
       ),
       procedure(
         `move 1 from 2 to 1
 move 3 from 1 to 3
 move 2 from 2 to 1
 move 1 from 1 to 2`.split("\n"),
-        0
-      )
+        0,
+      ),
     ),
-    "CMZ"
+    "CMZ",
   );
   assert.equal(run.call({}), "TPGVQPFDH");
 });

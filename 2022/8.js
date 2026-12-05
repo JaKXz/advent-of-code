@@ -47,7 +47,7 @@ test("part 1 example", () => {
 65332
 33549
 35390`),
-    21
+    21,
   );
 });
 
@@ -74,12 +74,12 @@ function calculateScenicScore(d = data) {
       }
       const left = visibleFromTreehousePredicate(
         tree,
-        row.slice(0, j).reverse()
+        row.slice(0, j).reverse(),
       );
       const right = visibleFromTreehousePredicate(tree, row.slice(j + 1));
       const top = visibleFromTreehousePredicate(
         tree,
-        col.slice(0, i).reverse()
+        col.slice(0, i).reverse(),
       );
       const bottom = visibleFromTreehousePredicate(tree, col.slice(i + 1));
       const score = left * right * top * bottom;
@@ -112,7 +112,7 @@ test("part 2 example", () => {
 65332
 33549
 35390`),
-    8
+    8,
   );
 });
 

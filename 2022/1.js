@@ -23,7 +23,7 @@ test("sum of the top 3 elves", () => {
     groupElves()
       .slice(0, 3)
       .reduce((acc, [_, cals]) => acc + cals, 0),
-    201524
+    201524,
   );
 });
 

@@ -29,7 +29,7 @@ PmmdzqPrVvPwwTWBwg
 wMqvLMZHhHMvwLHjbvcjnnSBnvTQFn
 ttgJtRGJQctTZtZT
 CrZsJsPPZsGzwwsLwLmpwMDw`),
-    157
+    157,
   );
   assert.equal(parseLineItems(), 7821);
 });
@@ -52,8 +52,8 @@ function prioritySummation(sum, badge, i, badges) {
   return badges.indexOf(badge) !== i
     ? sum
     : badge.toLowerCase() === badge
-    ? sum + badge.charCodeAt(0) - 96
-    : sum + badge.charCodeAt(0) - 38;
+      ? sum + badge.charCodeAt(0) - 96
+      : sum + badge.charCodeAt(0) - 38;
 }
 
 test("rucksacks per 3", () => {
@@ -64,7 +64,7 @@ PmmdzqPrVvPwwTWBwg
 wMqvLMZHhHMvwLHjbvcjnnSBnvTQFn
 ttgJtRGJQctTZtZT
 CrZsJsPPZsGzwwsLwLmpwMDw`),
-    70
+    70,
   );
   assert.equal(parseRucksacksPerTeamSize(), 2752);
 });

@@ -30,13 +30,13 @@ test("example 3", () => {
 test("example 4", () => {
   assert.equal(
     parseSignalStartLocation(`nznrnfrfntjfmvfwmzdfjlvtqnbhcprsg`),
-    10
+    10,
   );
 });
 test("example 5", () => {
   assert.equal(
     parseSignalStartLocation(`zcfzfwzzqfrljwzlrfnpqdbhtmscgvjw`),
-    11
+    11,
   );
 });
 

@@ -24,7 +24,7 @@ test("part 1", () => {
 2-8,3-7
 6-6,4-6
 2-6,4-8`),
-    2
+    2,
   );
   assert.equal(countPairsFullyContained(), 509);
 });
@@ -43,7 +43,7 @@ test("part 2", () => {
 2-8,3-7
 6-6,4-6
 2-6,4-8`),
-    4
+    4,
   );
   assert.equal(countPairsPartiallyContained(), 870);
 });
