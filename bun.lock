@@ -5,12 +5,12 @@
     "": {
       "name": "@jakxz/advent-of-code",
       "dependencies": {
-        "uvu": "latest",
+        "uvu": "^0.5.6",
       },
       "devDependencies": {
-        "prettier": "latest",
-        "pretty-quick": "latest",
-        "simple-git-hooks": "latest",
+        "prettier": "^3.8.1",
+        "pretty-quick": "^4.2.2",
+        "simple-git-hooks": "^2.13.1",
       },
     },
   },
