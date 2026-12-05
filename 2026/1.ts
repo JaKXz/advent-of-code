@@ -5,9 +5,6 @@ import { input } from "../shared/download-input.js";
 import { time } from "../shared/timer.js";
 
 const data: string[] = (await input(import.meta.url)).split("\n");
-// sort the list first
-// group the list by the same values
-// pick the 3 biggest sub lists
 
 function soln(
   input = data,
@@ -42,6 +39,7 @@ const ex = `57
 76`
   .split("\n")
   .map((val) => val.trim());
+
 test("p1 ex", async () => {
   const result = soln(ex);
 
@@ -55,7 +53,19 @@ test("p1", async () => {
 });
 
 test("p2 ex", async () => {
-  console.log(soln(ex, (a, b) => a.length - b.length));
+  assert.equal(
+    soln(ex, (a, b) => a.length - b.length),
+    193050,
+  );
+  console.log(await time(soln.bind(null, ex, (a, b) => a.length - b.length)));
+});
+
+test("p2", async () => {
+  assert.equal(
+    soln(data, (a, b) => a.length - b.length),
+    85599756,
+  );
+  console.log(await time(soln.bind(null, data, (a, b) => a.length - b.length)));
 });
 
 test.run();
