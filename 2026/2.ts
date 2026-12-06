@@ -42,15 +42,51 @@ function distance(start = "r", program = data) {
   ] as const
 ).forEach(([program, result]) => {
   test(program, () => {
-    // const program = "obbvb";
-    // console.log(maps);
     assert.equal(distance("r", program), result);
   });
 });
 
 test("p1", async () => {
-  assert.equal(distance(), 3840);
   console.log(await time(distance));
+  assert.equal(distance(), 3840);
+});
+
+function reprogram(program: string) {
+  const groups = Object.groupBy(program, (char) => char);
+  return (groups.r ?? [])
+    .concat(
+      colours
+        .slice(1)
+        .reduceRight((acc, colour) => acc.concat(groups[colour] ?? []), []),
+    )
+    .join("");
+}
+
+(
+  [
+    ["rybryb", "rrbbyy"],
+    ["vrvbvg", "rvvvbg"],
+  ] as const
+).forEach(([program, result]) => {
+  test(program, () => {
+    assert.equal(reprogram(program), result);
+  });
+});
+
+(
+  [
+    ["groovyyoyo", 55],
+    ["roygbvroygbvroygbv", 103],
+  ] as const
+).forEach(([program, result]) => {
+  test(program, () => {
+    assert.equal(distance("r", reprogram(program)), result);
+  });
+});
+
+test("p2", async () => {
+  console.log(await time(distance.bind(null, "r", reprogram(data))));
+  assert.equal(distance("r", reprogram(data)), 6493);
 });
 
 test.run();
