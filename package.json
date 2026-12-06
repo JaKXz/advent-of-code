@@ -17,7 +17,7 @@
     "pre-commit": "bun fmt --staged"
   },
   "scripts": {
-    "fmt": "bun fmt",
+    "check": "bun fmt --check",
     "prepare": "simple-git-hooks",
     "t": "uvu ."
   }
